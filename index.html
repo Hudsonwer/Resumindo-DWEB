@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aulas Web - Prática</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #f0f2f5; }
+        
+        header { 
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: white; 
+            padding: 1.5rem; 
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        nav { margin: 1rem 0; }
+        nav a { 
+            color: white; 
+            margin: 0 1rem; 
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+        nav a:hover { background: rgba(255,255,255,0.2); }
+        
+        main { max-width: 1000px; margin: 2rem auto; padding: 0 1rem; }
+        
+        section { 
+            background: white; 
+            margin: 2rem 0; 
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h2 { 
+            color: #2c3e50; 
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .flex-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        
+        .card {
+            flex: 1;
+            min-width: 250px;
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 6px;
+            border-left: 4px solid #3498db;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+        
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        th {
+            background: #2c3e50;
+            color: white;
+        }
+        
+        tr:hover { background: #f5f5f5; }
+        
+        .form-group {
+            margin: 1rem 0;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #2c3e50;
+            font-weight: bold;
+        }
+        
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #ddd;
+            border-radius: 4px;
+            font-size: 16px;
+            transition: border 0.3s;
+        }
+        
+        input:focus, select:focus, textarea:focus {
+            border-color: #3498db;
+            outline: none;
+        }
+        
+        button {
+            background: #43494d;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+        
+        button:hover {
+            background: #2980b9;
+        }
+        
+        @media (max-width: 768px) {
+            .flex-container { flex-direction: column; }
+            nav a { display: block; margin: 0.5rem 0; }
+            table { font-size: 14px; }
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #2c3e50;
+            color: white;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <h1>🚀 Curso de Desenvolvimento Web</h1>
+        <nav>
+            <a href="#intro">Introdução</a>
+            <a href="#elementos">Elementos HTML</a>
+            <a href="#formulario">Formulário</a>
+            <a href="#tabela">Tabela</a>
+            <a href="./jogo.html" target="_blank">Jogo Simples</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="intro">
+            <h2>📋 Sobre o Curso</h2>
+            <div class="flex-container">
+                <div class="card">
+                    <h3>HTML5</h3>
+                    <p>Estrutura semântica, tags, formulários, tabelas.</p>
+                </div>
+                <div class="card">
+                    <h3>CSS3</h3>
+                    <p>Estilização, Flexbox, Grid, Responsividade.</p>
+                </div>
+                <div class="card">
+                    <h3>JavaScript</h3>
+                    <p>Interatividade, DOM, Eventos, APIs.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="elementos">
+            <h2>🧱 Elementos HTML em Ação</h2>
+
+            <h3>Listas Ordenadas & Não Ordenadas</h3>
+            <div class="flex-container">
+                <div class="card">
+                    <h4>Conteúdo das Aulas:</h4>
+                    <ol>
+                        <li>HTML Básico</li>
+                        <li>Links & Tabelas</li>
+                        <li>Formulários</li>
+                        <li>CSS Básico</li>
+                    </ol>
+                </div>
+                <div class="card">
+                    <h4>Materiais Necessários:</h4>
+                    <ul>
+                        <li>Editor de Código</li>
+                        <li>Navegador Moderno</li>
+                        <li>Apostila UFF</li>
+                        <li>Exercícios W3Schools</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <h3 style="margin-top: 2rem;">Links de Estudo</h3>
+            <div class="card">
+                <p>🔗 Recursos úteis:</p>
+                <p>
+                    <a href="https://www.w3schools.com" target="_blank">W3Schools</a> | 
+                    <a href="#formulario">Pular para Formulário</a> |
+                </p>
+            </div>
+        </section>
+
+        <section id="formulario">
+            <h2>📝 Formulário de Contato</h2>
+            <p>Preencha os dados para receber materiais:</p>
+            
+            <form id="contatoForm" onsubmit="validarFormulario()">
+                <div class="form-group">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" required 
+                           placeholder="Digite seu nome" maxlength="50">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required 
+                           placeholder="seu@email.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="aula">Aula de Interesse:</label>
+                    <select id="aula" name="aula">
+                        <option value="">Selecione uma aula</option>
+                        <option value="html">HTML Básico</option>
+                        <option value="css">CSS e Design</option>
+                        <option value="js">JavaScript</option>
+                        <option value="projeto">Projeto Final</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label>Nível de Conhecimento:</label><br>
+                    <input type="radio" id="iniciante" name="nivel" value="iniciante" checked>
+                    <label for="iniciante" style="display: inline;">Iniciante</label>
+                    
+                    <input type="radio" id="intermediario" name="nivel" value="intermediario">
+                    <label for="intermediario" style="display: inline;">Intermediário</label>
+                    
+                    <input type="radio" id="avancado" name="nivel" value="avancado">
+                    <label for="avancado" style="display: inline;">Avançado</label>
+                </div>
+                
+                <div class="form-group">
+                    <label>Materiais Desejados:</label><br>
+                    <input type="checkbox" id="apostila" name="materiais[]" value="apostila">
+                    <label for="apostila" style="display: inline;">Apostila UFF</label><br>
+                    
+                    <input type="checkbox" id="exercicios" name="materiais[]" value="exercicios">
+                    <label for="exercicios" style="display: inline;">Exercícios W3Schools</label><br>
+                    
+                    <input type="checkbox" id="imagem" name="materiais[]" value="imagem">
+                    <label for="imagem" style="display: inline;">Imagem para Teste</label>
+                </div>
+                
+                <div class="form-group">
+                    <label for="mensagem">Mensagem/Dúvida:</label>
+                    <textarea id="mensagem" name="mensagem" rows="4" 
+                              placeholder="Digite sua mensagem aqui..."></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <button type="submit">Enviar Dados</button>
+                    <button type="reset" style="background: #95a5a6; margin-left: 1rem;">Limpar Formulário</button>
+                </div>
+            </form>
+        </section>
+
+        <section id="tabela">
+            <h2>📊 Cronograma de Avaliações</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Data</th>
+                        <th>Atividade</th>
+                        <th>Conteúdo</th>
+                        <th>Peso</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>03/10/2025</td>
+                        <td>Teste 1</td>
+                        <td>HTML Básico</td>
+                        <td>15%</td>
+                    </tr>
+                    <tr>
+                        <td>28/11/2025</td>
+                        <td>Teste 2</td>
+                        <td>CSS Completo</td>
+                        <td>15%</td>
+                    </tr>
+                    <tr>
+                        <td>04/11/2025</td>
+                        <td>Entrega Site</td>
+                        <td>Publicação WWW</td>
+                        <td>10%</td>
+                    </tr>
+                    <tr>
+                        <td>16/01/2026</td>
+                        <td>Teste 3</td>
+                        <td>JavaScript</td>
+                        <td>10%</td>
+                    </tr>
+                    <tr>
+                        <td>09/01/2026</td>
+                        <td>Apresentação</td>
+                        <td>Trabalho Final</td>
+                        <td>20%</td>
+                    </tr>
+                    <tr>
+                        <td>23/01/2026</td>
+                        <td>Prova Final</td>
+                        <td>Todo Conteúdo</td>
+                        <td>30%</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3" style="text-align: right; font-weight: bold;">Total:</td>
+                        <td style="font-weight: bold;">100%</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Curso de Desenvolvimento Web | Todas as técnicas aplicadas aqui foram ensinadas nas aulas</p>
+    </footer>
+
+    <script>
+        function validarFormulario() {
+            const nome = document.getElementById('nome').value;
+            const email = document.getElementById('email').value;
+            
+            if (nome.length < 3) {
+                alert('Nome deve ter pelo menos 3 caracteres!');
+                return false;
+            }
+            
+            if (!email.includes('@') || !email.includes('.')) {
+                alert('Por favor, insira um email válido!');
+                return false;
+            }
+            
+            alert('Formulário enviado com sucesso! Dados:\n' +
+                  'Nome: ' + nome + '\n' +
+                  'Email: ' + email);
+            
+            document.getElementById('contatoForm').reset();
+            return false; // Não envia realmente, só demonstra
+        }
+        
+        const linhas = document.querySelectorAll('tbody tr');
+        linhas.forEach(linha => {
+            linha.addEventListener('mouseenter', function() {
+                linhas.style.backgroundColor = '#e8f4fc';
+            });
+            linha.addEventListener('mouseleave', function() {
+                linhas.style.backgroundColor = '';
+            });
+        });
+    </script>
+</body>
+</html>
